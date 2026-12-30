@@ -1,5 +1,5 @@
 self.SKYFALL={
-"version": "0.5.3",
+"version": "0.5.4",
 "site": [
 "index.html",
 "accueil.html",
@@ -60,7 +60,7 @@ self.SKYFALL={
 ],
 "jouer/index.html": [
 6175,
-"8f7b060c4d58e3ca"
+"ce3c2831652d9ff6"
 ],
 "jouer/index.icon.png": [
 18724,
@@ -71,8 +71,8 @@ self.SKYFALL={
 "8a7c7d57f7da69bb"
 ],
 "jouer/index.pck": [
-15311292,
-"724af06cf89c84b6"
+26672712,
+"9e370385fcf89595"
 ],
 "jouer/index.png": [
 21443,
