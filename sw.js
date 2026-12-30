@@ -49,6 +49,7 @@ async function site(chemin, requete, page) {
   const copie = await c.match(cle);
   try {
     const r = await chercher(requete, copie ? 4000 : 0);
+    if (r.ok && !r.redirected) c.put(cle, r.clone()).catch(() => 0);
     if (r.ok || !copie) return r;
   } catch (err) { if (!copie) { const a = await c.match(base + "index.html"); if (a) return a; throw err; } }
   return copie;
@@ -58,7 +59,7 @@ self.addEventListener("fetch", e => {
   const u = new URL(e.request.url);
   if (e.request.method !== "GET" || !u.href.startsWith(base)) return;
   let chemin = u.href.slice(base.length).split(/[?#]/)[0];
-  if (/\.(apk|zip|mp4)$/.test(chemin) || /^(sw\.js|version\.js(on)?)$/.test(chemin)) return;
+  if (/\.(apk|zip|gz|mp4)$/.test(chemin) || /^(sw\.js|version\.js(on)?)$/.test(chemin)) return;
   if (chemin === "" || chemin.endsWith("/")) chemin += "index.html";
   if (chemin === "jouer") chemin = "jouer/index.html";
   // Le téléchargement volontaire doit toujours passer par le réseau
