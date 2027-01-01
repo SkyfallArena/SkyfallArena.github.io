@@ -1,5 +1,5 @@
 // Réseau d'abord, copie locale hors connexion. Limité à ce dossier.
-const CACHE = "sa-cheat-center-1";
+const CACHE = "sa-cheat-center-2";
 const FILES = ["./", "manifest.webmanifest", "icon-180.png", "icon-192.png", "anton.woff2", "barlow-400.woff2", "barlow-600.woff2", "barlow-700.woff2"];
 self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))); });
 self.addEventListener("activate", e => e.waitUntil(self.clients.claim()));

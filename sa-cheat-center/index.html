@@ -2,7 +2,7 @@
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>SA Cheat Center</title>
-<meta name="description" content="Des cheats pour GTA San Andreas mobile, en modifiant ta sauvegarde. Gratuit, sans installation.">
+<meta name="description" content="Des cheats pour GTA San Andreas et Vice City mobile, en modifiant ta sauvegarde. Gratuit, sans installation.">
 <meta name="theme-color" content="#0b1030">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="SA Cheats">
@@ -58,16 +58,16 @@ select{width:100%;min-height:50px;margin-top:6px;padding:8px 12px;border-radius:
 <header>
 <svg viewBox="0 0 800 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0b1030"/><stop offset=".4" stop-color="#3a1b5c"/><stop offset=".75" stop-color="#b83a6b"/><stop offset="1" stop-color="#ff9a4d"/></linearGradient><linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe08a"/><stop offset="1" stop-color="#ff5c7a"/></linearGradient><linearGradient id="low" x2="0" y2="1"><stop offset=".35" stop-color="#120c26" stop-opacity="0"/><stop offset="1" stop-color="#120c26"/></linearGradient></defs>
 <path fill="url(#sky)" d="M0 0h800v420H0z"/><circle cx="500" cy="170" r="112" fill="url(#sun)"/><g id="city"></g><g id="palms" fill="#0c0719" stroke="#0c0719"></g><path fill="url(#low)" d="M0 0h800v420H0z"/></svg>
-<div class="in"><h1>SA Cheat Center</h1><p>Pour GTA San Andreas mobile, version classique. Ouvre ta sauvegarde, coche tes cheats, enregistre.</p></div>
+<div class="in"><h1>SA Cheat Center</h1><p>Pour GTA San Andreas et Vice City sur mobile, versions classiques. Ouvre ta sauvegarde, coche tes cheats, enregistre.</p></div>
 </header>
 <main class="in">
 <label class="pick" id="pick"><span id="pickText">Choisir ma sauvegarde</span><input type="file" id="file"></label>
-<p class="note" id="hint">Le fichier s'appelle GTASAsf suivi d'un numéro, par exemple GTASAsf1.b. Il reste sur ton appareil : rien n'est envoyé.</p>
+<p class="note" id="hint">San Andreas : GTASAsf1.b, par exemple. Vice City : GTA3sf1.b. La page reconnaît le jeu toute seule. Ton fichier reste sur ton appareil : rien n'est envoyé.</p>
 <p class="note" id="install" hidden>Pour l'avoir comme une appli : dans Safari, touche Partager, puis « Sur l'écran d'accueil ».</p>
 <div id="msg" role="status" hidden></div>
 <button class="alt" id="report" hidden>Copier le rapport de cette sauvegarde</button>
 <section id="work" hidden>
-<h2 id="name"></h2><dl id="facts"></dl><p class="note" id="where"></p>
+<h2 id="title"></h2><p class="note" id="name"></p><dl id="facts"></dl><p class="note" id="where"></p>
 <div id="cars"></div>
 <h2>Tes cheats</h2><div id="groups"></div>
 </section>
@@ -77,17 +77,18 @@ select{width:100%;min-height:50px;margin-top:6px;padding:8px 12px;border-radius:
 <h2>Trouver la sauvegarde sur iPhone</h2>
 <h3>D'abord, sans ordinateur</h3>
 <ol><li>Ouvre l'app <strong>Fichiers</strong>, puis <strong>Sur mon iPhone</strong>.</li>
-<li>Si un dossier <strong>GTA San Andreas</strong> est là, garde une copie du fichier GTASAsf, puis ouvre-le avec cette page.</li>
+<li>Si un dossier <strong>GTA San Andreas</strong> ou <strong>GTA Vice City</strong> est là, garde une copie du fichier de sauvegarde, puis ouvre-le avec cette page.</li>
 <li>Ferme GTA, remplace l'ancien fichier par le nouveau, <strong>avec exactement le même nom</strong>, puis relance le jeu.</li></ol>
 <h3>Pas de dossier GTA ? Avec un ordinateur</h3>
 <ol><li>Branche l'iPhone et ouvre un logiciel qui sauvegarde les données d'une app, comme <strong>iMazing</strong>.</li>
 <li>Sauvegarde les données de GTA et garde cette copie intacte.</li>
-<li>Dans le dossier <strong>Documents</strong> du jeu, prends le fichier GTASAsf et passe-le dans cette page.</li>
+<li>Dans le dossier <strong>Documents</strong> du jeu, prends le fichier de sauvegarde et passe-le dans cette page. Il commence par <strong>GTASAsf</strong> pour San Andreas et par <strong>GTA3sf</strong> pour Vice City sur Android ; sur iPhone, le nom peut changer un peu.</li>
 <li>Remets le fichier modifié à sa place, puis restaure les données sur l'iPhone.</li></ol>
-<p><strong>Pas encore essayé sur un vrai iPhone.</strong> Les cheats viennent de l'appli Android. Si le format de ta sauvegarde est différent, la page refuse et ne crée rien.</p>
+<p><strong>Pas encore essayé sur un vrai iPhone.</strong> Les cheats sont les mêmes que dans l'appli Android, où ils marchent. Si le format de ta sauvegarde est différent, la page refuse et ne crée rien.</p>
 <p>Projet de fan gratuit, sans lien avec Rockstar Games.</p>
 </div></section>
 <script type="application/json" id="data">{"civil":[400,401,402,403,404,405,406,408,409,410,411,412,413,414,415,418,419,420,421,422,423,424,426,428,429,431,434,436,437,438,439,440,442,443,444,445,448,451,455,456,457,458,459,461,462,463,466,467,468,470,471,474,475,477,478,479,480,481,482,483,485,486,489,491,492,494,495,496,498,499,500,502,503,504,505,506,507,508,509,510,514,515,516,517,518,521,522,524,525,526,527,529,530,531,532,533,534,535,536,539,540,541,542,543,545,546,547,549,550,551,552,554,555,556,557,558,559,560,561,562,565,566,567,568,571,572,573,574,575,576,578,579,580,581,582,583,585,586,587,588,589,600,602,603,604,605,609],"boats":[430,446,452,453,454,472,473,484,493,595],"far":{"400":6,"401":6,"402":6,"403":12,"404":6,"405":6,"406":12,"407":12,"408":12,"409":6,"410":6,"411":6,"412":6,"413":12,"414":12,"415":6,"416":12,"417":18,"418":6,"419":6,"420":6,"421":6,"422":6,"423":12,"424":6,"425":18,"426":6,"427":12,"428":12,"429":6,"430":18,"431":12,"432":12,"433":12,"434":6,"436":6,"437":12,"438":6,"439":6,"440":12,"442":6,"443":12,"444":12,"445":6,"446":18,"447":18,"448":4,"451":6,"452":18,"453":18,"454":18,"455":12,"456":12,"457":6,"458":6,"459":12,"460":18,"461":4,"462":4,"463":4,"466":6,"467":6,"468":4,"469":18,"470":6,"471":4,"472":18,"473":18,"474":6,"475":6,"476":18,"477":6,"478":6,"479":6,"480":6,"481":4,"482":12,"483":12,"484":18,"485":6,"486":12,"487":18,"488":18,"489":6,"490":12,"491":6,"492":6,"493":18,"494":6,"495":6,"496":6,"497":18,"498":12,"499":12,"500":6,"502":6,"503":6,"504":6,"505":6,"506":6,"507":6,"508":12,"509":4,"510":4,"511":18,"512":18,"513":18,"514":12,"515":12,"516":6,"517":6,"518":6,"519":18,"520":18,"521":4,"522":4,"523":12,"524":12,"525":12,"526":6,"527":6,"528":12,"529":6,"530":6,"531":6,"532":12,"533":6,"534":6,"535":6,"536":6,"539":6,"540":6,"541":6,"542":6,"543":6,"544":12,"545":6,"546":6,"547":6,"548":18,"549":6,"550":6,"551":6,"552":12,"553":24,"554":6,"555":6,"556":12,"557":12,"558":6,"559":6,"560":6,"561":6,"562":6,"563":18,"565":6,"566":6,"567":6,"568":6,"571":6,"572":6,"573":12,"574":6,"575":6,"576":6,"577":50,"578":12,"579":6,"580":6,"581":4,"582":12,"583":6,"585":6,"586":4,"587":6,"588":12,"589":6,"592":50,"593":18,"595":18,"596":12,"597":12,"598":12,"599":12,"600":6,"601":12,"602":6,"603":6,"604":6,"605":6,"609":12},"first":13,"groups":[["🏆 Les meilleurs véhicules","Apparaît devant CJ : mets-toi dehors, dans un endroit dégagé.","Voiture la plus rapide : Infernus","spawn 411","Aussi rapide, colle à la route : Turismo","spawn 451","Rapide et stable : Bullet","spawn 541","Moto la plus rapide : NRG-500","spawn 522","Tout-terrain : Sandking","spawn 495","Avion : Hydra, un jet à missiles","spawn 520","Hélicoptère de combat : Hunter","spawn 425","Hélicoptère facile : Maverick","spawn 487","Bateau rapide : Squalo (au bord de l'eau)","spawn 446","Le plus solide : Rhino, le tank","spawn 432"],["🏆 Les meilleures armes","Remplacent celles du même genre que tu portes.","Le pack complet : une par genre","weapon 24,weapon 27,weapon 29,weapon 31,weapon 34,weapon 38,weapon 16","Pistolet le plus puissant : Desert Eagle","weapon 24","Fusil à pompe : SPAS-12, tire très vite","weapon 27","Mitraillette : MP5","weapon 29","Fusil d'assaut : M4, chargeur de 50","weapon 31","Plus longue portée : fusil de précision","weapon 34","Plus gros débit : minigun","weapon 38"],["🔥 Émeutes et chaos","Les émeutes ont lieu à Los Santos.","Mode zinzin : émeutes, tempête, gangs au minigun","riot 1,weather 19,people fight,gangs minigun","Émeutes","riot 1","Tout le monde se bat","people fight","Tout le monde t'attaque","people attack","Les gangs t'adorent","people friends","Émeutes arrêtées","riot 0","Passants normaux","people normal"],["⛈️ Météo","Reste bloquée jusqu'à « Météo normale ».","Tempête de sable","weather 19","Orage et pluie","weather 8","Brouillard épais","weather 9","Canicule et smog","weather 2","Grand soleil","weather 17","Ciel gris","weather 4","Brume verte","weather 20","Météo normale","weather normal"],["🕒 Heure et vitesse","Remets l'heure normale avant une mission qui demande d'attendre.","Midi","hour 12","Coucher de soleil","hour 20","Minuit","hour 0","Heure arrêtée","minute 100000000","Journées très rapides","minute 50","Heure à vitesse normale","minute 1000","Jeu au ralenti","speed 50","Jeu accéléré","speed 150","Jeu à vitesse normale","speed 100"],["⭐ Police","","Enlever mes étoiles","wanted 0","Plus jamais recherché","police off","6 étoiles","wanted 6","Police normale","police on"],["🔫 Gangs","","Gangs au minigun","gangs minigun","Gangs au lance-roquettes","gangs rocket","Gangs au lance-flammes","gangs flame","Gangs aux fusils d'assaut","gangs rifle","Gangs au katana","gangs katana","Armes de gangs normales","gangs normal","Quartiers Ballas et Vagos à Grove Street","territory"],["🚗 Ville","Les voitures garées changent quand tu t'éloignes et reviens.","Voitures garées : sportives","parked sport","Voitures garées : lowriders","parked lowrider","Voitures garées : monster trucks","parked monster","Voitures garées : motos","parked bike","Voitures garées : tanks","parked tank","Voitures garées normales","parked normal","Nitro dans tous les taxis","taxi","Toute la carte visible","map"],["💪 CJ","","CJ musclé","body muscle","CJ gros","body fat","CJ maigre","body thin","Respect au maximum","skill respect","Charme au maximum","skill appeal","Tireur d'élite avec toutes les armes","skill weapons","Pilote : voiture, moto, vélo, avion","skill driving","Endurance au maximum","skill stamina","Souffle sous l'eau au maximum","skill lungs","Pro des jeux d'argent","skill gambling"],["⚡ Pouvoirs","","Super vie (176) et super armure (150)","super","Ne se fatigue jamais","perk run","Résiste au feu","perk fire","Recharge rapide","perk reload","Prochaine mort et arrestation gratuites","perk free"],["💰 Argent et munitions","","+ 1 000 000 $","cash 1000000","+ 10 000 000 $","cash 10000000","Argent au maximum : 99 999 999 $","cash 99999999","Munitions : 99 999 par arme","bullets 99999"],["🗡️ Une arme précise","Remplace l'arme du même genre que tu portes.","Minigun","weapon 38","Lance-roquettes","weapon 35","Lance-roquettes à tête chercheuse","weapon 36","Lance-flammes","weapon 37","M4","weapon 31","AK-47","weapon 30","Fusil de précision","weapon 34","Fusil à pompe de combat","weapon 27","Canon scié","weapon 26","Uzi","weapon 28","Tec-9","weapon 32","MP5","weapon 29","Desert Eagle","weapon 24","Pistolet silencieux","weapon 23","Grenades","weapon 16","Cocktails Molotov","weapon 18","Explosifs et détonateur","weapon 39","Katana","weapon 8","Tronçonneuse","weapon 9","Parachute","weapon 46","Lunettes de vision nocturne","weapon 44","Lunettes thermiques","weapon 45","Bombe de peinture","weapon 41"],["😇 Tout remettre normal","Ne touche pas à ton argent, à tes armes ni à CJ.","Météo, heure, émeutes, passants, gangs et véhicules","calm"],["🚘 Sportives","","Infernus","spawn 411","Turismo","spawn 451","Cheetah","spawn 415","Bullet","spawn 541","Banshee","spawn 429","Comet","spawn 480","Super GT","spawn 506","ZR-350","spawn 477","Buffalo","spawn 402","Phoenix","spawn 603","Euros","spawn 587","Alpha","spawn 602","Hotring Racer","spawn 494","Hotring Racer 2","spawn 502","Hotring Racer 3","spawn 503","Windsor","spawn 555","Feltzer","spawn 533"],["🚘 Tuning et lowriders","","Sultan","spawn 560","Elegy","spawn 562","Jester","spawn 559","Uranus","spawn 558","Stratum","spawn 561","Flash","spawn 565","Voodoo","spawn 412","Remington","spawn 534","Slamvan","spawn 535","Blade","spawn 536","Savanna","spawn 567","Broadway","spawn 575","Tornado","spawn 576","Greenwood","spawn 492"],["🚘 Motos et vélos","","NRG-500","spawn 522","FCR-900","spawn 521","PCJ-600","spawn 461","BF-400","spawn 581","Sanchez","spawn 468","Freeway","spawn 463","Wayfarer","spawn 586","Faggio","spawn 462","Pizzaboy","spawn 448","Quad","spawn 471","BMX","spawn 481","Vélo","spawn 509","VTT","spawn 510"],["🚘 4x4 et tout-terrain","","Sandking","spawn 495","Patriot","spawn 470","Landstalker","spawn 400","Huntley","spawn 579","Rancher","spawn 489","Rancher 2","spawn 505","Mesa","spawn 500","BF Injection","spawn 424","Bandito","spawn 568","Yosemite","spawn 554","Bobcat","spawn 422","Picador","spawn 600","Sadler","spawn 543","Sadler abîmé","spawn 605","Walton","spawn 478"],["🚘 Police et secours","","Police Los Santos","spawn 596","Police San Fierro","spawn 597","Police Las Venturas","spawn 598","Police Ranger","spawn 599","Moto de police","spawn 523","FBI Rancher","spawn 490","Camion du FBI","spawn 528","Blindé du SWAT","spawn 601","Enforcer","spawn 427","Ambulance","spawn 416","Camion de pompiers","spawn 407","Pompiers à échelle","spawn 544","Barracks","spawn 433"],["🚘 Classiques","","Stallion","spawn 439","Sabre","spawn 475","Clover","spawn 542","Hustler","spawn 545","Hotknife","spawn 434","Hermes","spawn 474","Blista Compact","spawn 496","Club","spawn 589","Stretch","spawn 409","Stafford","spawn 580","Romero","spawn 442","Bloodring Banger","spawn 504","Esperanto","spawn 419","Buccaneer","spawn 518","Tampa","spawn 549","Virgo","spawn 491","Majestic","spawn 517","Bravura","spawn 401","Manana","spawn 410","Previon","spawn 436","Cadrona","spawn 527","Fortune","spawn 526"],["🚘 Berlines et breaks","","Sentinel","spawn 405","Washington","spawn 421","Premier","spawn 426","Admiral","spawn 445","Elegant","spawn 507","Emperor","spawn 585","Merit","spawn 551","Sunrise","spawn 550","Vincent","spawn 540","Intruder","spawn 546","Primo","spawn 547","Willard","spawn 529","Nebula","spawn 516","Glendale","spawn 466","Glendale abîmée","spawn 604","Oceanic","spawn 467","Tahoma","spawn 566","Perennial","spawn 404","Moonbeam","spawn 418","Solair","spawn 458","Regina","spawn 479","Taxi","spawn 420","Cabbie","spawn 438"],["🚘 Fourgons et utilitaires","","Pony","spawn 413","Rumpo","spawn 440","Fourgon RC","spawn 459","Burrito","spawn 482","Camper","spawn 483","Journey","spawn 508","Marchand de glaces","spawn 423","Hot-dog","spawn 588","Newsvan","spawn 582","Securicar","spawn 428","Mule","spawn 414","Yankee","spawn 456","Boxville","spawn 498","Boxville 2","spawn 609","Benson","spawn 499","Utility Van","spawn 552","Dépanneuse","spawn 525","Trashmaster","spawn 408"],["🚘 Bizarres","","Vortex (aéroglisseur)","spawn 539","Kart","spawn 571","Caddy (golf)","spawn 457","Tondeuse","spawn 572","Baggage","spawn 485","Tug","spawn 583","Balayeuse","spawn 574","Chariot élévateur","spawn 530","Tracteur","spawn 531"],["🚘 Géants (peuvent rester coincés)","","Rhino (tank)","spawn 432","Monster","spawn 444","Monster A","spawn 556","Monster B","spawn 557","Dune","spawn 573","Dumper","spawn 406","Bulldozer","spawn 486","Moissonneuse","spawn 532","Bus","spawn 431","Autocar","spawn 437","Linerunner","spawn 403","Tanker","spawn 514","Roadtrain","spawn 515","Packer","spawn 443","Flatbed","spawn 455","DFT-30","spawn 578","Bétonnière","spawn 524"],["🚘 Avions","Il faut beaucoup de place : une piste ou un grand champ.","Hydra (jet à missiles)","spawn 520","Rustler (mitrailleuses)","spawn 476","Stuntplane","spawn 513","Shamal","spawn 519","Dodo","spawn 593","Cropduster","spawn 512","Beagle","spawn 511","Skimmer (hydravion)","spawn 460","Nevada","spawn 553","AT-400 (avion de ligne)","spawn 577","Andromada (avion-cargo)","spawn 592"],["🚘 Hélicoptères","","Hunter (armé)","spawn 425","Seasparrow (mitrailleuse)","spawn 447","Maverick","spawn 487","Sparrow","spawn 469","Maverick de la police","spawn 497","Hélico de la télé","spawn 488","Raindance","spawn 563","Cargobob","spawn 548","Leviathan","spawn 417"],["🚘 Bateaux","Mets CJ face à l'eau, tout au bord.","Squalo","spawn 446","Jetmax","spawn 493","Speeder","spawn 452","Predator (police)","spawn 430","Launch","spawn 595","Garde-côtes","spawn 472","Canot","spawn 473","Tropic","spawn 454","Marquis (voilier)","spawn 484","Reefer","spawn 453"]],"garage":[["⭐ Les meilleures",[411,"Infernus"],[451,"Turismo"],[541,"Bullet"],[415,"Cheetah"],[506,"Super GT"],[494,"Hotring Racer"],[522,"NRG-500"],[495,"Sandking"]],["Sportives",[411,"Infernus"],[451,"Turismo"],[415,"Cheetah"],[541,"Bullet"],[429,"Banshee"],[480,"Comet"],[506,"Super GT"],[477,"ZR-350"],[402,"Buffalo"],[603,"Phoenix"],[587,"Euros"],[602,"Alpha"],[494,"Hotring Racer"],[502,"Hotring Racer 2"],[503,"Hotring Racer 3"],[555,"Windsor"],[533,"Feltzer"]],["Tuning et lowriders",[560,"Sultan"],[562,"Elegy"],[559,"Jester"],[558,"Uranus"],[561,"Stratum"],[565,"Flash"],[412,"Voodoo"],[534,"Remington"],[535,"Slamvan"],[536,"Blade"],[567,"Savanna"],[575,"Broadway"],[576,"Tornado"],[492,"Greenwood"]],["Motos et vélos",[522,"NRG-500"],[521,"FCR-900"],[461,"PCJ-600"],[581,"BF-400"],[468,"Sanchez"],[463,"Freeway"],[586,"Wayfarer"],[462,"Faggio"],[448,"Pizzaboy"],[471,"Quad"],[481,"BMX"],[509,"Vélo"],[510,"VTT"]],["4x4 et tout-terrain",[495,"Sandking"],[470,"Patriot"],[400,"Landstalker"],[579,"Huntley"],[489,"Rancher"],[505,"Rancher 2"],[500,"Mesa"],[424,"BF Injection"],[568,"Bandito"],[554,"Yosemite"],[422,"Bobcat"],[600,"Picador"],[543,"Sadler"],[605,"Sadler abîmé"],[478,"Walton"]],["Police et secours",[596,"Police Los Santos"],[597,"Police San Fierro"],[598,"Police Las Venturas"],[599,"Police Ranger"],[523,"Moto de police"],[490,"FBI Rancher"],[528,"Camion du FBI"],[601,"Blindé du SWAT"],[427,"Enforcer"],[416,"Ambulance"],[407,"Camion de pompiers"],[544,"Pompiers à échelle"],[433,"Barracks"]],["Classiques",[439,"Stallion"],[475,"Sabre"],[542,"Clover"],[545,"Hustler"],[434,"Hotknife"],[474,"Hermes"],[496,"Blista Compact"],[589,"Club"],[409,"Stretch"],[580,"Stafford"],[442,"Romero"],[504,"Bloodring Banger"],[419,"Esperanto"],[518,"Buccaneer"],[549,"Tampa"],[491,"Virgo"],[517,"Majestic"],[401,"Bravura"],[410,"Manana"],[436,"Previon"],[527,"Cadrona"],[526,"Fortune"]],["Berlines et breaks",[405,"Sentinel"],[421,"Washington"],[426,"Premier"],[445,"Admiral"],[507,"Elegant"],[585,"Emperor"],[551,"Merit"],[550,"Sunrise"],[540,"Vincent"],[546,"Intruder"],[547,"Primo"],[529,"Willard"],[516,"Nebula"],[466,"Glendale"],[604,"Glendale abîmée"],[467,"Oceanic"],[566,"Tahoma"],[404,"Perennial"],[418,"Moonbeam"],[458,"Solair"],[479,"Regina"],[420,"Taxi"],[438,"Cabbie"]],["Fourgons et utilitaires",[413,"Pony"],[440,"Rumpo"],[459,"Fourgon RC"],[482,"Burrito"],[483,"Camper"],[508,"Journey"],[423,"Marchand de glaces"],[588,"Hot-dog"],[582,"Newsvan"],[428,"Securicar"],[414,"Mule"],[456,"Yankee"],[498,"Boxville"],[609,"Boxville 2"],[499,"Benson"],[552,"Utility Van"],[525,"Dépanneuse"],[408,"Trashmaster"]],["Bizarres",[539,"Vortex (aéroglisseur)"],[571,"Kart"],[457,"Caddy (golf)"],[572,"Tondeuse"],[485,"Baggage"],[583,"Tug"],[574,"Balayeuse"],[530,"Chariot élévateur"],[531,"Tracteur"]],["Géants (peuvent rester coincés)",[432,"Rhino (tank)"],[444,"Monster"],[556,"Monster A"],[557,"Monster B"],[573,"Dune"],[406,"Dumper"],[486,"Bulldozer"],[532,"Moissonneuse"],[431,"Bus"],[437,"Autocar"],[403,"Linerunner"],[514,"Tanker"],[515,"Roadtrain"],[443,"Packer"],[455,"Flatbed"],[578,"DFT-30"],[524,"Bétonnière"]]]}</script>
+<script type="application/json" id="viceData">{"civil":[130,131,132,134,135,138,139,140,141,142,143,144,145,148,149,150,151,152,153,154,158,159,164,166,168,169,170,172,174,175,178,179,186,187,188,189,191,192,193,196,197,198,200,201,204,205,206,207,208,209,210,211,212,213,215,216,219,221,222,224,225,226,228,229,230,232,233,234,235,236],"boats":[136,160,176,182,183,184,190,202,203,214,223],"far":{"130":6,"131":6,"132":6,"133":14,"134":6,"135":6,"136":16,"137":10,"138":10,"139":6,"140":6,"141":6,"142":6,"143":10,"144":10,"145":6,"146":10,"147":10,"148":10,"149":6,"150":6,"151":6,"152":6,"153":10,"154":6,"155":16,"156":10,"157":10,"158":10,"159":6,"160":16,"161":14,"162":10,"163":10,"164":6,"166":4,"167":14,"168":6,"169":6,"170":10,"172":6,"173":14,"174":6,"175":6,"176":16,"177":16,"178":4,"179":10,"182":16,"183":16,"184":16,"185":14,"186":10,"187":6,"188":6,"189":10,"190":16,"191":4,"192":4,"193":4,"196":6,"197":6,"198":4,"199":16,"200":6,"201":6,"202":16,"203":16,"204":6,"205":6,"206":6,"207":6,"208":6,"209":6,"210":6,"211":6,"212":10,"213":10,"214":16,"215":6,"216":6,"217":16,"218":16,"219":6,"220":10,"221":6,"222":6,"223":16,"224":6,"225":6,"226":6,"227":16,"228":10,"229":10,"230":6,"232":6,"233":6,"234":6,"235":6,"236":6},"first":12,"groups":[["🏆 Les meilleurs véhicules","Sauvegarde dehors : il apparaît devant Tommy. Sauvegarde dans une planque : il t'attend garé dans la rue, juste à côté.","Voiture de sport : Infernus","spawn 141","Sportive, colle à la route : Cheetah","spawn 145","Voiture de course : Hotring Racer","spawn 224","Moto rapide : PCJ-600","spawn 191","Tout-terrain : Sandking","spawn 225","Hélicoptère de combat : Hunter","spawn 155","Hélicoptère facile : Maverick","spawn 217","Hélicoptère qui flotte, armé : Sea Sparrow","spawn 177","Bateau rapide : Cuban Jetmax (au bord de l'eau)","spawn 223","Le plus solide : Rhino, le tank","spawn 162"],["🏆 Les meilleures armes","Remplacent celles du même genre que tu portes.","Le pack complet : une par genre","weapon 11,weapon 12,weapon 18,weapon 20,weapon 25,weapon 26,weapon 33,weapon 29","Pistolet le plus puissant : Python","weapon 18","Fusil à pompe : SPAS-12, tire très vite","weapon 20","Mitraillette : MP5","weapon 25","Fusil d'assaut : M4","weapon 26","Précision, tir rapide : PSG-1","weapon 29","Plus gros débit : minigun","weapon 33"],["🔥 Chaos","Les policiers et les secours restent normaux.","Mode zinzin : bagarre générale, ouragan, gangs au minigun","people fight,weather 5,gangs minigun","Tout le monde se bat","people fight","Tout le monde t'attaque","people attack","Passants normaux","people normal"],["⛈️ Météo","Reste bloquée jusqu'à « Météo normale ».","Ouragan","weather 5","Orage et pluie","weather 2","Brouillard","weather 3","Grand soleil","weather 4","Ciel gris","weather 1","Météo normale","weather normal"],["🕒 Heure","Remets l'heure normale avant une mission qui demande d'attendre.","Midi","hour 12","Coucher de soleil","hour 20","Minuit","hour 0","Heure arrêtée","minute 100000000","Journées très rapides","minute 50","Heure à vitesse normale","minute 1000"],["⭐ Police","Charger une sauvegarde enlève déjà tes étoiles.","Plus jamais recherché","police off","Police normale","police normal"],["🔫 Gangs","","Gangs au minigun","gangs minigun","Gangs au lance-roquettes","gangs rocket","Gangs au lance-flammes","gangs flame","Gangs au M4","gangs rifle","Gangs au katana","gangs katana","Armes de gangs normales","gangs normal"],["🚗 Ville","Les véhicules garés changent quand tu t'éloignes et reviens.","Véhicules garés : sportives","parked sport","Véhicules garés : motos","parked bike","Véhicules garés : tout-terrain","parked monster","Véhicules garés : tanks","parked tank","Véhicules garés normaux","parked normal","Taxis qui sautent","taxi"],["⚡ Pouvoirs de Tommy","","Super vie (200) et super armure (200)","super","Ne se fatigue jamais","perk run","Résiste au feu","perk fire","Recharge rapide","perk reload","Prochaine mort et arrestation gratuites","perk free"],["💰 Argent","","+ 1 000 000 $","cash 1000000","+ 10 000 000 $","cash 10000000","Argent à 99 999 999 $","cash 99999999"],["🗡️ Une arme précise","Remplace l'arme du même genre que tu portes.","Minigun","weapon 33","M60","weapon 32","Lance-roquettes","weapon 30","Lance-flammes","weapon 31","M4","weapon 26","Kruger","weapon 27","PSG-1, précision","weapon 29","Fusil de précision","weapon 28","SPAS-12","weapon 20","Fusil à canon court","weapon 21","Fusil à pompe","weapon 19","MP5","weapon 25","Mac 10","weapon 24","Uzi","weapon 23","Tec-9","weapon 22","Python","weapon 18","Colt 45","weapon 17","Grenades","weapon 12","Gaz lacrymogène","weapon 14","Cocktails Molotov","weapon 15","Tronçonneuse","weapon 11","Katana","weapon 10","Machette","weapon 9","Batte de baseball","weapon 6","Coup de poing américain","weapon 1"],["😇 Tout remettre normal","Ne touche pas à ton argent, à tes armes ni à Tommy.","Météo, heure, police, passants, gangs et véhicules","calm"],["🚘 Sportives","","Infernus","spawn 141","Cheetah","spawn 145","Cheetah de la police","spawn 236","Banshee","spawn 159","Comet","spawn 210","Deluxo","spawn 211","Stinger","spawn 132","Phoenix","spawn 207","Sabre Turbo","spawn 206","Hotring Racer","spawn 224","Hotring Racer 2","spawn 232","Hotring Racer 3","spawn 233"],["🚘 Motos","","PCJ-600","spawn 191","Sanchez","spawn 198","Freeway","spawn 193","Angel","spawn 166","Faggio","spawn 192","Pizza Boy","spawn 178"],["🚘 4x4 et tout-terrain","","Sandking","spawn 225","Patriot","spawn 200","Landstalker","spawn 130","Rancher","spawn 219","Mesa Grande","spawn 230","BF Injection","spawn 154","Bobcat","spawn 152","Walton","spawn 208"],["🚘 Police et secours","","Police","spawn 156","FBI Washington","spawn 147","FBI Rancher","spawn 220","Enforcer","spawn 157","Ambulance","spawn 146","Camion de pompiers","spawn 137","Barracks","spawn 163"],["🚘 Classiques","","Cuban Hermes","spawn 164","Hermes","spawn 204","Voodoo","spawn 142","Sabre","spawn 205","Stallion","spawn 169","Virgo","spawn 221","Esperanto","spawn 149","Idaho","spawn 131","Manana","spawn 140","Blista Compact","spawn 226","Stretch","spawn 139","Love Fist","spawn 201","Romero","spawn 172","Bloodring Banger","spawn 234","Bloodring Banger 2","spawn 235"],["🚘 Berlines, breaks et taxis","","Sentinel","spawn 135","Sentinel XS","spawn 174","Admiral","spawn 175","Washington","spawn 151","Greenwood","spawn 222","Glendale","spawn 196","Oceanic","spawn 197","Perennial","spawn 134","Regina","spawn 209","Taxi","spawn 150","Cabbie","spawn 168","Zebra","spawn 188","Kaufman","spawn 216"],["🚘 Fourgons et utilitaires","","Pony","spawn 143","Rumpo","spawn 170","Burrito","spawn 212","Gang Burrito","spawn 179","Top Fun","spawn 189","Moonbeam","spawn 148","Spand Express","spawn 213","Marchand de glaces","spawn 153","Securicar","spawn 158","Mule","spawn 144","Yankee","spawn 186","Boxville","spawn 228","Benson","spawn 229","Trashmaster","spawn 138"],["🚘 Bizarres","","Caddy (golf)","spawn 187","Baggage","spawn 215","Rhino, le tank","spawn 162"],["🚘 Géants","","Bus","spawn 161","Coach","spawn 167","Linerunner","spawn 133","Packer","spawn 173","Flatbed","spawn 185"],["🚘 Hélicoptères et hydravion","Il faut de la place : évite les rues étroites.","Hunter","spawn 155","Maverick","spawn 217","Sparrow","spawn 199","Sea Sparrow","spawn 177","VCN Maverick","spawn 218","Maverick de la police","spawn 227","Skimmer (sur l'eau)","spawn 190"],["🚘 Bateaux","Sauvegarde face à l'eau, tout au bord.","Cuban Jetmax","spawn 223","Squalo","spawn 176","Speeder","spawn 182","Predator","spawn 160","Garde-côtes","spawn 202","Dinghy","spawn 203","Rio","spawn 136","Tropic","spawn 184","Reefer","spawn 183","Marquis","spawn 214"]],"garage":[["⭐ Les meilleures",[141,"Infernus"],[145,"Cheetah"],[224,"Hotring Racer"],[211,"Deluxo"],[191,"PCJ-600"],[198,"Sanchez"],[225,"Sandking"]],["Sportives",[141,"Infernus"],[145,"Cheetah"],[236,"Cheetah de la police"],[159,"Banshee"],[210,"Comet"],[211,"Deluxo"],[132,"Stinger"],[207,"Phoenix"],[206,"Sabre Turbo"],[224,"Hotring Racer"],[232,"Hotring Racer 2"],[233,"Hotring Racer 3"]],["Motos",[191,"PCJ-600"],[198,"Sanchez"],[193,"Freeway"],[166,"Angel"],[192,"Faggio"],[178,"Pizza Boy"]],["4x4 et tout-terrain",[225,"Sandking"],[200,"Patriot"],[130,"Landstalker"],[219,"Rancher"],[230,"Mesa Grande"],[154,"BF Injection"],[152,"Bobcat"],[208,"Walton"]],["Police et secours",[156,"Police"],[147,"FBI Washington"],[220,"FBI Rancher"],[157,"Enforcer"],[146,"Ambulance"],[137,"Camion de pompiers"],[163,"Barracks"]],["Classiques",[164,"Cuban Hermes"],[204,"Hermes"],[142,"Voodoo"],[205,"Sabre"],[169,"Stallion"],[221,"Virgo"],[149,"Esperanto"],[131,"Idaho"],[140,"Manana"],[226,"Blista Compact"],[139,"Stretch"],[201,"Love Fist"],[172,"Romero"],[234,"Bloodring Banger"],[235,"Bloodring Banger 2"]],["Berlines, breaks et taxis",[135,"Sentinel"],[174,"Sentinel XS"],[175,"Admiral"],[151,"Washington"],[222,"Greenwood"],[196,"Glendale"],[197,"Oceanic"],[134,"Perennial"],[209,"Regina"],[150,"Taxi"],[168,"Cabbie"],[188,"Zebra"],[216,"Kaufman"]],["Fourgons et utilitaires",[143,"Pony"],[170,"Rumpo"],[212,"Burrito"],[179,"Gang Burrito"],[189,"Top Fun"],[148,"Moonbeam"],[213,"Spand Express"],[153,"Marchand de glaces"],[158,"Securicar"],[144,"Mule"],[186,"Yankee"],[228,"Boxville"],[229,"Benson"],[138,"Trashmaster"]],["Bizarres",[187,"Caddy (golf)"],[215,"Baggage"],[162,"Rhino, le tank"]]]}</script>
 <script>
 // Moteur : même travail que SaveGame, SaveEdits et SaveFiles de l'application Android.
 const SA = (() => {
@@ -593,11 +594,364 @@ const SA = (() => {
   return {Save, change, vehicles, conflict};
 })();
 
+// Moteur Vice City : même travail que ViceSave de l'application Android.
+const VC = (() => {
+  const UNKNOWN = -1, SIZE = 201828, BLOCKS = 23, MAX_MONEY = 99999999, AMMO = 9999;
+  const WORLD = 0, PLAYER = 1, GARAGES = 2, GANGS = 13, PARKED = 14, INFO = 18, PEOPLE = 22;
+  const MINUTE_LENGTH = 0x50, HOUR = 0x58, MINUTE = 0x5C, WEATHER = 0x84, FORCED = 0x8C, INTERIOR = 0xA0, TAXI = 0xA4, SCRIPT = 0xE4;
+  const PED = 18, FORWARD = 0x14, POSITION = 0x34, HEALTH = 0x354, ARMOUR = 0x358, WEAPONS = 0x408, WEAPON = 24, MAX_WANTED = 0x730;
+  const CARS = 0x30, CAR = 0x28, GANG_ARMS = 0x1C, SPOT = 0x2C, FIRST_SPOT = 0x20, CLOSE = 0x19, STREET = 60, TANK = 162;
+  const MONEY = 4, SHOWN = 0x13, TIRED = 0x1F, RELOAD = 0x20, FIRE = 0x21, TOP_HEALTH = 0x22, TOP_ARMOUR = 0x23, ARREST = 0x24, DEATH = 0x25;
+  const WANTED = 30, SPAWNED = 39;
+  const SLOTS = [[1,1],[2,11],[12,16],[17,18],[19,21],[22,25],[26,27],[30,33],[28,29],[34,36]];
+  const GIFTS = [11, 12, 18, 20, 25, 26, 33, 29];
+  const CLIPS = {17:17,18:6,20:7,29:7,22:50,23:30,24:30,25:30,26:30,27:30,31:500,33:500,32:100};
+  const ARMS = {minigun: 33, rocket: 30, flame: 31, rifle: 26, katana: 10};
+  const MODELS = {sport: [141,145,159,210,207,211,206,224], bike: [191,198,193,166], monster: [225,200,154], tank: [TANK]};
+  const fail = m => { throw new Error(m); };
+  const inside = (v, a, b) => v >= a && v <= b;
+  const slot = w => SLOTS.findIndex(([a, b]) => inside(w, a, b));
+  const unknown = () => fail("demande inconnue");
+
+  class Save {
+    constructor(bytes) {
+      this.b = bytes;
+      this.d = new DataView(bytes.buffer, bytes.byteOffset, bytes.length);
+      this.at = []; this.size = [];
+      this.understood = bytes.length === SIZE && this.i32(SIZE - 4) === this.checksum() && this.findBlocks()
+        && this.isWorld() && this.isPlayer() && this.isInfo();
+    }
+    i32(a) { return this.d.getInt32(a, true); }
+    i16(a) { return this.d.getInt16(a, true); }
+    f32(a) { return this.d.getFloat32(a, true); }
+    s8(a) { return this.d.getInt8(a); }
+    w32(a, v) { this.d.setInt32(a, v, true); }
+    w16(a, v) { this.d.setInt16(a, v, true); }
+    wf(a, v) { this.d.setFloat32(a, v, true); }
+    checksum() { let s = 0; for (let i = 0; i < this.b.length - 4; i++) s += this.b[i]; return s | 0; }
+    seal() { this.w32(SIZE - 4, this.checksum()); }
+    findBlocks() {
+      for (let i = 0, a = 0; i < BLOCKS; i++) {
+        const n = this.i32(a);
+        if (n <= 0 || n > SIZE - 12 - a) return false;
+        this.at.push(a + 4); this.size.push(n);
+        a += 4 + n;
+      }
+      return true;
+    }
+    isTag(a, tag) { return [...tag].every((c, i) => this.b[a + i] === c.charCodeAt(0)) && this.b[a + tag.length] === 0; }
+    isWorld() {
+      const a = this.at[WORLD], n = this.size[WORLD];
+      return n > SCRIPT && this.isTag(a + SCRIPT, "SCR") && this.i32(a + SCRIPT - 4) === n - SCRIPT
+        && inside(this.i32(a + MINUTE_LENGTH), 1, 100000000) && inside(this.s8(a + HOUR), 0, 23) && inside(this.s8(a + MINUTE), 0, 59)
+        && inside(this.i16(a + WEATHER), 0, 6) && inside(this.i16(a + WEATHER + 4), 0, 6) && inside(this.i16(a + FORCED), -1, 6)
+        && inside(this.i32(a + INTERIOR), 0, 40) && inside(this.i32(a + TAXI), 0, 1);
+    }
+    isPlayer() {
+      const a = this.at[PLAYER], p = a + PED;
+      if (this.size[PLAYER] !== 1892 || this.i32(a) !== 1886 || this.i32(a + 4) !== 1 || this.i32(a + 8) !== 0) return false;
+      if (!inside(this.f32(p + HEALTH), 1, 255) || !inside(this.f32(p + ARMOUR), 0, 255)
+        || !inside(this.i32(p + MAX_WANTED), 0, 6) || !inside(this.i32(p + MAX_WANTED + 4), 0, 100000)) return false;
+      return SLOTS.every((s, i) => {
+        const w = p + WEAPONS + i * WEAPON, type = this.i32(w);
+        return (type === 0 || inside(type, ...s)) && inside(this.i32(w + 4), 0, 4) && inside(this.i32(w + 8), 0, 10000)
+          && inside(this.i32(w + 12), 0, 1000000);
+      });
+    }
+    isInfo() {
+      const a = this.at[INFO], n = this.size[INFO];
+      return inside(n, 376, 4096) && this.i32(a) === n - 4 && this.i32(a + MONEY) >= 0
+        && inside(this.b[a + TOP_HEALTH], 100, 250) && inside(this.b[a + TOP_ARMOUR], 100, 250)
+        && [TIRED, RELOAD, FIRE, ARREST, DEATH].every(k => inside(this.s8(a + k), 0, 1));
+    }
+    block(k, size, what) { return this.size[k] === size ? this.at[k] : fail(what + " non reconnus"); }
+    get ped() { return this.at[PLAYER] + PED; }
+    get money() { return this.understood ? this.i32(this.at[INFO] + MONEY) : UNKNOWN; }
+    get health() { return this.understood ? Math.round(this.f32(this.ped + HEALTH)) : UNKNOWN; }
+    get armour() { return this.understood ? Math.round(this.f32(this.ped + ARMOUR)) : UNKNOWN; }
+    get indoors() { return this.i32(this.at[WORLD] + INTERIOR) !== 0; }
+    cars() {
+      const out = new Map();
+      if (!this.understood || this.size[GARAGES] !== 7880) return out;
+      for (let i = 0; i < 48; i++) {
+        const m = this.i32(this.at[GARAGES] + CARS + i * CAR);
+        if (m === 0) continue;
+        if (!inside(m, 130, 236)) return new Map();
+        out.set(i, m);
+      }
+      return out;
+    }
+    /** Pour comprendre une sauvegarde refusée : tailles et début de chaque partie. */
+    report() {
+      const hex = (a, n) => Array.from(this.b.subarray(a, a + n), v => v.toString(16).padStart(2, "0")).join("");
+      const sum = this.b.length > 4 && this.i32(this.b.length - 4) === this.checksum();
+      let out = `Vice City, taille ${this.b.length}, somme ${sum ? "juste" : "fausse"}, ${this.understood ? "reconnue" : "non reconnue"}\n`;
+      for (let i = 0, a = 0; i < 40 && a + 4 <= this.b.length; i++) {
+        const n = this.i32(a);
+        out += `${i} (${n}) ${hex(a + 4, Math.min(i === PLAYER ? 1400 : i === WORLD ? 260 : i === INFO ? 120 : 32, Math.max(n, 0)))}\n`;
+        if (n <= 0 || a + 4 + n > this.b.length) break;
+        a += 4 + n;
+      }
+      return out;
+    }
+
+    // ---------------------------------------------------------- changements
+    /** n : états d'origine gardés, par numéro (Uint8Array) ; v : listes de véhicules. */
+    apply(one, n, v) {
+      const car = /^(car|paint|armour) (\d{1,2}) (\d{1,3})$/.exec(one);
+      if (car) return this.changeCar(car[1], +car[2], +car[3], v);
+      const [name, value = ""] = one.split(/ (.*)/s), world = this.at[WORLD], info = this.at[INFO], b = this.b;
+      const num = (min, max) => { const k = /^\d{1,9}$/.test(value) ? +value : -1; return inside(k, min, max) ? k : unknown(); };
+      switch (name) {
+        case "money": this.addMoney(250000); break;
+        case "cash": this.addMoney(num(1, MAX_MONEY)); break;
+        case "health": this.heal(); break;
+        case "super": b[info + TOP_HEALTH] = b[info + TOP_ARMOUR] = 200; this.heal(); break;
+        case "ammo": this.refill(); break;
+        case "weapons": this.arm(); break;
+        case "weapon": this.give(num(1, 33)); break;
+        case "weather": this.weather(value === "normal" ? -1 : num(0, 5)); break;
+        case "hour": b[world + HOUR] = num(0, 23); b[world + MINUTE] = 0; break;
+        case "minute": this.w32(world + MINUTE_LENGTH, num(20, 100000000)); break;
+        case "taxi": this.w32(world + TAXI, 1); break;
+        case "police": this.police(value, n); break;
+        case "people": this.people(value, n); break;
+        case "gangs": this.gangs(value, n); break;
+        case "parked": this.parked(value, n, v); break;
+        case "spawn": this.spawn(num(130, 236), n, v); break;
+        case "perk": for (const k of {run: [TIRED], reload: [RELOAD], fire: [FIRE], free: [ARREST, DEATH]}[value] || unknown()) b[info + k] = 1; break;
+        case "calm": this.calm(n, v); break;
+        default: unknown();
+      }
+    }
+    addMoney(bonus) {
+      const a = this.at[INFO]; let m = this.i32(a + MONEY);
+      if (m < MAX_MONEY) m = Math.min(MAX_MONEY, m + bonus); // une partie déjà au-dessus garde son argent
+      this.w32(a + MONEY, m); this.w32(a + SHOWN, m);
+    }
+    heal() {
+      const a = this.at[INFO], p = this.ped;
+      this.wf(p + HEALTH, Math.max(this.b[a + TOP_HEALTH], this.f32(p + HEALTH)));
+      this.wf(p + ARMOUR, Math.max(this.b[a + TOP_ARMOUR], this.f32(p + ARMOUR)));
+    }
+    weapon(k) { return this.ped + WEAPONS + k * WEAPON; }
+    refill() {
+      for (let k = 2; k < 9; k++) { // ni les poings, ni les armes blanches, ni le détonateur
+        const a = this.weapon(k);
+        if (!this.i32(a)) continue;
+        this.w32(a + 4, 0);
+        this.w32(a + 8, Math.max(this.i32(a + 8), 1));
+        this.w32(a + 12, Math.max(AMMO, this.i32(a + 12)));
+      }
+    }
+    arm() {
+      for (const w of GIFTS) if (!this.i32(this.weapon(slot(w)))) this.give(w);
+      this.refill();
+    }
+    give(w) {
+      const k = slot(w);
+      if (k < 0 || w === 13 || w === 16) fail("arme inconnue");
+      const a = this.weapon(k), gun = k > 1;
+      this.b.fill(0, a, a + WEAPON);
+      this.w32(a, w); this.w32(a + 8, gun ? CLIPS[w] || 1 : 1); this.w32(a + 12, gun ? AMMO : 1);
+    }
+    weather(id) {
+      const a = this.at[WORLD];
+      this.w16(a + FORCED, id);
+      if (id >= 0) { this.w16(a + WEATHER, id); this.w16(a + WEATHER + 4, id); }
+    }
+    police(value, n) {
+      const a = this.ped + MAX_WANTED, stars = this.i32(a);
+      if (value === "off") {
+        if (stars > 0) n[WANTED] = this.b.slice(a, a + 8);
+        this.b.fill(0, a, a + 8);
+      } else if (value === "normal") {
+        if (stars > 0) return;
+        if (n[WANTED]?.length === 8) this.b.set(n[WANTED], a);
+        else { this.w32(a, 6); this.w32(a + 4, 7200); }
+      } else unknown();
+    }
+    people(mode, n) {
+      const at = this.block(PEOPLE, 748, "passants"), type = t => at + 12 + t * 32;
+      if (!this.isTag(at + 4, "PTP") || [0, 1, 2, 3].some(t => this.i32(type(t)) !== 1 << t)) fail("passants non reconnus");
+      this.backToNormal(PEOPLE, at, 748, (this.i32(type(4) + 24) & 1) !== 0, n);
+      if (mode === "normal") return;
+      if (mode !== "attack" && mode !== "fight") unknown();
+      for (let t = 4; t <= 20; t++) {
+        if (this.i32(type(t)) === 1 || t === 6 || t === 16) continue; // inutilisé, policiers, secours
+        const e = type(t) + 24;
+        this.w32(e, this.i32(e) | (mode === "fight" ? 0xFFFFF : 1));
+      }
+    }
+    gangs(arms, n) {
+      const at = this.block(GANGS, 228, "gangs"), places = [];
+      for (let g = 0; g < 9; g++) places.push(at + GANG_ARMS + g * 24, at + GANG_ARMS + g * 24 + 4);
+      if (!this.isTag(at + 4, "GNG") || !places.every(a => inside(this.i32(a), 0, 36))) fail("gangs non reconnus");
+      this.backToNormal(GANGS, at, 228, Object.values(ARMS).some(w => places.every(a => this.i32(a) === w)), n);
+      if (arms === "normal") return;
+      const w = ARMS[arms] || unknown();
+      for (const a of places) this.w32(a, w);
+    }
+    backToNormal(k, at, size, changed, n) {
+      if (changed) this.b.set(this.saved(k, size, n), at);
+      else n[k] = this.b.slice(at, at + size);
+    }
+    saved(k, size, n) {
+      return n[k]?.length === size ? n[k] : fail("état d'origine introuvable : repars de ta sauvegarde d'origine");
+    }
+
+    // ------------------------------------------------------------ véhicules
+    changeCar(action, place, value, v) {
+      if (!this.cars().has(place)) fail("aucun véhicule à cette place");
+      const a = this.at[GARAGES] + CARS + place * CAR;
+      if (action === "car") {
+        if (!v.fitsGarage(value)) fail("véhicule inconnu");
+        this.w32(a, value); this.w16(a + 0x23, -1); this.b[a + 0x25] = 0;
+      } else if (action === "paint") this.b[a + 0x20] = this.b[a + 0x21] = Math.min(94, value);
+      else this.w32(a + 0x1C, this.i32(a + 0x1C) | 0x1F);
+    }
+    parkedAt() {
+      const at = this.block(PARKED, 8172, "véhicules garés"), n = this.i32(at + 0x10);
+      let good = this.isTag(at + 4, "CGN") && inside(n, 1, 185) && inside(this.s8(at + 0x18), 0, 3);
+      for (let i = 0; good && i < n; i++) {
+        const s = this.spot(at, i);
+        good = inside(this.i32(s), -236, 236) && inside(this.f32(s + 0x10), -360, 720)
+          && Math.abs(this.f32(s + 4)) <= 3000 && Math.abs(this.f32(s + 8)) <= 3000;
+      }
+      return good ? at : fail("véhicules garés non reconnus");
+    }
+    spot(at, i) { return at + FIRST_SPOT + i * SPOT; }
+    spots(at) { return Array.from({length: this.i32(at + 0x10)}, (_, i) => this.spot(at, i)); }
+    isCivil(s, v) { const m = this.i32(s); return m < 0 || v.isCivil(m); }
+    parked(kind, n, v) {
+      const at = this.parkedAt(), spots = this.spots(at), b = this.b;
+      const spawned = this.takeSpawned(at, n), changed = this.isParkingChanged(spots, v);
+      const models = changed ? this.saved(PARKED, spots.length * 8, n) : new Uint8Array(spots.length * 8);
+      spots.forEach((s, i) => {
+        if (changed) { b.set(models.subarray(i * 8, i * 8 + 4), s); b.set(models.subarray(i * 8 + 4, i * 8 + 8), s + 0x14); }
+        else { models.set(b.subarray(s, s + 4), i * 8); models.set(b.subarray(s + 0x14, s + 0x18), i * 8 + 4); }
+      });
+      if (!changed) n[PARKED] = models;
+      if (kind !== "normal") {
+        const chosen = MODELS[kind] || unknown();
+        let next = 0;
+        for (const s of spots) {
+          if (!this.isCivil(s, v)) continue;
+          this.w32(s, chosen[next++ % chosen.length]); this.w32(s + 0x14, -1);
+        }
+      }
+      if (spawned) {
+        const place = this.place(n), s = this.spot(at, place);
+        this.keep(place, s, n);
+        b.set(spawned, s);
+      }
+    }
+    isParkingChanged(spots, v) {
+      return Object.values(MODELS).some(models => {
+        const is = s => models.includes(this.i32(s));
+        return spots.some(is) && !spots.some(s => !is(s) && this.isCivil(s, v));
+      });
+    }
+    /** Là où le véhicule apparaîtrait ; une erreur si c'est impossible. */
+    choosePlace(at, model, v) {
+      const p = this.ped, x = this.f32(p + POSITION), y = this.f32(p + POSITION + 4), near = this.indoors;
+      if (near && v.isOnWater(model)) fail("Tommy est à l'intérieur. Pour un bateau, prends une sauvegarde faite au bord de l'eau");
+      let found = -1, best = near ? STREET : -1;
+      this.spots(at).forEach((s, i) => {
+        if (!this.isCivil(s, v) && this.i32(s) !== TANK || this.i16(s + 0x28) !== -1) return;
+        const away = Math.hypot(Math.fround(this.f32(s + 4) - x), Math.fround(this.f32(s + 8) - y));
+        if (near ? away < best : away > best) { best = away; found = i; }
+      });
+      return found >= 0 ? found : fail(near ? "aucune place de parking près de cette planque. Essaie depuis une autre" : "aucun emplacement libre pour ce véhicule");
+    }
+    canSpawn(model, v) { try { this.choosePlace(this.parkedAt(), model, v); return true; } catch (e) { return false; } }
+    spawn(model, n, v) {
+      const far = v.distance(model), p = this.ped, f = Math.fround;
+      if (!far) fail("véhicule inconnu");
+      if (this.indoors && v.isOnWater(model)) this.choosePlace(0, model, v);
+      const x = this.f32(p + POSITION), y = this.f32(p + POSITION + 4), z = this.f32(p + POSITION + 8);
+      const ax = this.f32(p + FORWARD), ay = this.f32(p + FORWARD + 4);
+      if (!(Math.abs(x) <= 2400 && Math.abs(y) <= 2000 && inside(z, -50, 500) && inside(f(Math.hypot(ax, ay)), f(.95), f(1.05)))) fail("position de Tommy non reconnue");
+      const at = this.parkedAt();
+      this.takeSpawned(at, n);
+      const place = this.choosePlace(at, model, v), s = this.spot(at, place);
+      this.keep(place, s, n);
+      this.w32(s, model);
+      if (!this.indoors) {
+        this.wf(s + 4, x + f(ax * far)); this.wf(s + 8, y + f(ay * far)); this.wf(s + 12, v.isOnWater(model) ? 5.7 : z + 1);
+        const angle = Math.atan2(-ax, ay) * 180 / Math.PI;
+        this.wf(s + 0x10, angle < 0 ? angle + 360 : angle);
+      }
+      this.w32(s + 0x14, -1);
+      this.b[s + 0x18] = 1; this.b[s + 0x19] = this.b[s + 0x1A] = 0;
+      this.w32(s + 0x20, 0); this.w32(s + 0x24, -1); this.w16(s + 0x28, -1);
+      this.b[s + 0x2A] = 0;
+      this.b[at + CLOSE] = 255; // autorise l'apparition tout près de Tommy
+    }
+    place(n) { const k = n[SPAWNED]; return new DataView(k.buffer, k.byteOffset).getInt32(0); }
+    keep(place, s, n) {
+      const k = new Uint8Array(4 + SPOT);
+      new DataView(k.buffer).setInt32(0, place);
+      k.set(this.b.subarray(s, s + SPOT), 4);
+      n[SPAWNED] = k;
+    }
+    /** Rend son véhicule d'origine à l'emplacement emprunté, et donne ce qui s'y trouvait. */
+    takeSpawned(at, n) {
+      const k = n[SPAWNED];
+      if (k?.length !== 4 + SPOT || !inside(this.place(n), 0, this.i32(at + 0x10) - 1)) return null;
+      const s = this.spot(at, this.place(n)), now = this.b.slice(s, s + SPOT), before = k.slice(4);
+      const moved = now.slice(4, 0x14).some((x, i) => x !== before[4 + i]);
+      const replaced = this.i32(s) > 0 && now.slice(0, 4).some((x, i) => x !== before[i]);
+      if (!moved && !replaced) return null;
+      this.b.set(before, s);
+      return now;
+    }
+    calm(n, v) {
+      this.weather(-1);
+      this.w32(this.at[WORLD] + MINUTE_LENGTH, 1000);
+      this.police("normal", n); this.people("normal", n); this.gangs("normal", n);
+      const at = this.parkedAt();
+      this.takeSpawned(at, n);
+      this.b[at + CLOSE] = 0;
+      this.parked("normal", n, v);
+    }
+  }
+
+  /** Applique les demandes à une copie. Au moindre refus, rien n'est rendu. */
+  function change(bytes, what, normals, v) {
+    const g = new Save(bytes.slice()), kept = {...normals};
+    if (!g.understood) fail("sauvegarde non reconnue");
+    for (const one of what.split(",")) { g.apply(one, kept, v); g.seal(); }
+    if (!new Save(g.b).understood) fail("vérification finale ratée");
+    return {bytes: g.b, normals: kept};
+  }
+  const vehicles = all => {
+    const civil = new Set(all.civil), boats = new Set(all.boats), garage = new Set(all.garage.flatMap(g => g.slice(1).map(c => c[0])));
+    return {isCivil: m => civil.has(m), isOnWater: m => boats.has(m), fitsGarage: m => garage.has(m), distance: m => all.far[m] || 0};
+  };
+  const topic = what => { const [n, v] = what.split(" "); return n === "perk" ? what : n === "weapon" ? "weapon " + slot(+v) : n; };
+  const conflict = (a, b) => a === "calm" || b === "calm"
+    || a.split(",").some(x => b.split(",").some(y => topic(x) === topic(y)));
+  return {Save, change, vehicles, conflict, SIZE};
+})();
+
 {
-const $ = id => document.getElementById(id), data = JSON.parse($("data").textContent), vehicles = SA.vehicles(data);
+const $ = id => document.getElementById(id), read = id => JSON.parse($(id).textContent);
 const plain = t => t.replace(/^[^\p{L}\d+]+/u, "");
-const KEY = "sa-etat-normal";
-let bytes = null, game = null, name = "", chosen = [], looks = {};
+const GAMES = {
+  sa: {title: "GTA San Andreas", engine: SA, data: read("data"), key: "sa-etat-normal", near: " devant CJ",
+    indoors: g => g.f32(g.block(2) + 28) > 800, canSpawn: g => !GAMES.sa.indoors(g),
+    where: inside => inside ? "CJ est à l'intérieur : aucun véhicule ne peut apparaître. Prends une sauvegarde faite dehors, comme la 9 ou la 10."
+      : "CJ est dehors : un véhicule peut apparaître devant lui. Reste sur place une dizaine de secondes après le chargement."},
+  vice: {title: "GTA Vice City", engine: VC, data: read("viceData"), key: "sa-etat-normal-vice", near: " près de Tommy",
+    indoors: g => g.indoors, canSpawn: (g, m, v) => g.canSpawn(m, v),
+    where: (inside, street) => !inside ? "Tommy est dehors : un véhicule peut apparaître devant lui, s'il y a la place."
+      : street ? "Tommy est à l'intérieur : le véhicule t'attendra garé dans la rue, tout près. Pour un bateau, prends une sauvegarde faite au bord de l'eau."
+      : "Tommy est à l'intérieur, et il n'y a pas de place de parking à côté : aucun véhicule ne peut apparaître. Prends une sauvegarde faite dehors, comme la 9."}};
+for (const k in GAMES) GAMES[k].vehicles = GAMES[k].engine.vehicles(GAMES[k].data);
+/** Une sauvegarde de Vice City a toujours la même taille ; celles de San Andreas en ont une autre. */
+const which = (b, file) => b.length === VC.SIZE || /^GTA(3|VC)sf/i.test(file) ? GAMES.vice : GAMES.sa;
+let bytes = null, kind = GAMES.sa, game = null, name = "", chosen = [], looks = {};
 const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1;
 $("install").hidden = !ios || navigator.standalone === true;
 navigator.serviceWorker?.register("sw.js").catch(() => {});
@@ -611,11 +965,11 @@ navigator.serviceWorker?.register("sw.js").catch(() => {});
     for (const [dx, dy] of [[-70,-6],[-56,-38],[-18,-58],[30,-54],[62,-30],[72,4],[-52,28],[50,32]]) p += `<path stroke-width="1" d="M${x + 4} ${420 - h}q${dx * .5} ${dy - 26} ${dx} ${dy + 12}q${-dx * .45} ${-dy * .4 - 14} ${-dx} ${-dy - 12}z"/>`; return p; };
   $("palms").innerHTML = palm(690, 300) + palm(745, 205) + palm(70, 235); }
 
-const kept = () => { try { const o = JSON.parse(localStorage.getItem(KEY) || "{}"), n = {}; for (const k in o) n[k] = Uint8Array.from(atob(o[k]), c => c.charCodeAt(0)); return n; } catch (e) { return {}; } };
-const keep = n => { try { const o = {}; for (const k in n) o[k] = btoa(String.fromCharCode(...n[k])); localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) { /* navigation privée */ } };
+const kept = () => { try { const o = JSON.parse(localStorage.getItem(kind.key) || "{}"), n = {}; for (const k in o) n[k] = Uint8Array.from(atob(o[k]), c => c.charCodeAt(0)); return n; } catch (e) { return {}; } };
+const keep = n => { try { const o = {}; for (const k in n) o[k] = btoa(String.fromCharCode(...n[k])); localStorage.setItem(kind.key, JSON.stringify(o)); } catch (e) { /* navigation privée */ } };
 const say = (text, good) => { $("msg").hidden = !text; $("msg").textContent = text; $("msg").className = good ? "good" : ""; };
 const euro = n => n.toLocaleString("fr-FR");
-const carName = m => { for (const g of data.garage) for (const [id, n] of g.slice(1)) if (id === m) return n; return "véhicule n° " + m; };
+const carName = m => { for (const g of kind.data.garage) for (const [id, n] of g.slice(1)) if (id === m) return n; return "véhicule n° " + m; };
 
 function requests() { return [...Object.values(looks).flat(), ...chosen]; }
 function bar() {
@@ -627,16 +981,17 @@ function bar() {
 }
 function toggle(what) {
   if (chosen.includes(what)) chosen = chosen.filter(c => c !== what);
-  else chosen = [...chosen.filter(c => !SA.conflict(c, what)), what];
+  else chosen = [...chosen.filter(c => !kind.engine.conflict(c, what)), what];
   bar();
 }
 function show() {
-  $("work").hidden = false; $("name").textContent = name;
+  const data = kind.data;
+  $("work").hidden = false; $("title").textContent = kind.title; $("name").textContent = name;
   $("facts").replaceChildren(...[["Argent", euro(game.money) + " $"], ["Vie", game.health], ["Armure", game.armour]].flatMap(([t, v]) => {
     const a = document.createElement("dt"), b = document.createElement("dd"); a.textContent = t; b.textContent = v; return [a, b]; }));
-  const z = game.f32(game.block(2) + 28), indoors = z > 800;
-  $("where").textContent = indoors ? "CJ est à l'intérieur : aucun véhicule ne peut apparaître. Prends une sauvegarde faite dehors, comme la 9 ou la 10."
-    : "CJ est dehors : un véhicule peut apparaître devant lui. Reste sur place une dizaine de secondes après le chargement.";
+  const inside = kind.indoors(game), can = {};
+  for (const g of data.groups.slice(data.first)) for (let k = 3; k < g.length; k += 2) can[g[k]] = kind.canSpawn(game, +g[k].split(" ")[1], kind.vehicles);
+  $("where").textContent = kind.where(inside, Object.values(can).some(Boolean));
   const cars = $("cars"); cars.replaceChildren();
   for (const [place, model] of game.cars()) {
     const l = document.createElement("label"), s = document.createElement("select");
@@ -648,11 +1003,11 @@ function show() {
   }
   $("groups").replaceChildren(...data.groups.map((g, i) => {
     const d = document.createElement("details"), h = document.createElement("summary"), n = document.createElement("b");
-    h.append(plain(g[0]) + (i >= data.first ? " devant CJ" : ""), n); d.append(h);
+    h.append(plain(g[0]) + (i >= data.first ? kind.near : ""), n); d.append(h);
     if (g[1]) { const p = document.createElement("p"); p.className = "note"; p.textContent = g[1]; d.append(p); }
     for (let k = 2; k < g.length; k += 2) {
       const l = document.createElement("label"), c = document.createElement("input");
-      l.className = "item"; c.type = "checkbox"; c.value = g[k + 1]; c.disabled = indoors && g[k + 1].startsWith("spawn");
+      l.className = "item"; c.type = "checkbox"; c.value = g[k + 1]; c.disabled = can[c.value] === false;
       c.onchange = () => toggle(c.value); l.append(c, g[k]); d.append(l);
     }
     return d; }));
@@ -664,8 +1019,8 @@ $("file").onchange = async e => {
   chosen = []; looks = {}; $("work").hidden = $("bar").hidden = $("report").hidden = true; say("");
   try {
     if (f.size > 5e6) throw new Error("ce fichier est trop gros pour une sauvegarde de GTA");
-    bytes = new Uint8Array(await f.arrayBuffer()); name = f.name; game = new SA.Save(bytes);
-    if (!game.understood || game.moneyAt < 0 || game.healthAt < 0) { $("report").hidden = false; throw new Error("ce fichier n'a pas le format attendu. Rien n'a été modifié. Copie le rapport pour qu'on comprenne pourquoi"); }
+    bytes = new Uint8Array(await f.arrayBuffer()); name = f.name; kind = which(bytes, name); game = new kind.engine.Save(bytes);
+    if (!game.understood || game.money < 0 || game.health < 0) { $("report").hidden = false; throw new Error("ce fichier n'a pas le format attendu. Rien n'a été modifié. Copie le rapport pour qu'on comprenne pourquoi"); }
     $("pickText").textContent = "Choisir une autre sauvegarde"; show();
   } catch (x) { say("Impossible : " + x.message + "."); }
 };
@@ -677,12 +1032,12 @@ $("clear").onclick = () => { chosen = []; looks = {}; show(); say(""); };
 $("go").onclick = async () => {
   let shared = false;
   try {
-    const out = SA.change(bytes, requests().join(","), kept(), vehicles);
+    const out = kind.engine.change(bytes, requests().join(","), kept(), kind.vehicles);
     const file = new File([out.bytes], name, {type: "application/octet-stream"});
     if (ios && navigator.canShare?.({files: [file]})) { await navigator.share({files: [file]}); shared = true; }
     else { const a = document.createElement("a"); a.href = URL.createObjectURL(file); a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); }
     keep(out.normals);
-    say((shared ? "Si tu as choisi « Enregistrer dans Fichiers », c'est bon. " : "") + `Sauvegarde modifiée prête. Remets-la dans GTA sous le nom ${name}, et garde l'ancienne au cas où.`, true);
+    say((shared ? "Si tu as choisi « Enregistrer dans Fichiers », c'est bon. " : "") + `Sauvegarde modifiée prête. Remets-la dans GTA sous le nom ${name}, et garde l'ancienne au cas où.`, true);
   } catch (x) { say("Rien n'a été enregistré : " + (x?.name === "AbortError" ? "enregistrement annulé" : x?.message || "erreur inconnue") + "."); }
   $("msg").scrollIntoView({block: "center"});
 };
